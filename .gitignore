@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+vector_index/
+.streamlit/secrets.toml
+.DS_Store

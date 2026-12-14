@@ -1,0 +1,17 @@
+[
+  {"id": 1, "type": "Factual", "question": "What courses are available?", "expected": "Lists the UG courses (B.Tech branches, BCA, B.Com) and/or PG programmes", "expected_ids": [1, 2], "keywords": ["B.Tech", "BCA", "MBA", "MCA"]},
+  {"id": 2, "type": "Factual", "question": "What is the admission process?", "expected": "Online application, GITEE/JEE Main, counselling, document verification, fee payment", "expected_ids": [4], "keywords": ["GITEE", "counselling", "entrance", "JEE"]},
+  {"id": 3, "type": "Factual", "question": "Does the college provide hostel facilities?", "expected": "Yes - separate boys/girls hostels with security, Wi-Fi, warden", "expected_ids": [12], "keywords": ["boys", "girls", "security", "warden"]},
+  {"id": 4, "type": "Paraphrased", "question": "Which programs can students study?", "expected": "Relevant course information (same as test 1)", "expected_ids": [1, 2], "keywords": ["B.Tech", "BCA", "MBA", "MCA"]},
+  {"id": 5, "type": "Factual", "question": "What is the placement support?", "expected": "Aptitude training, mock interviews, resume workshops, recruitment drives", "expected_ids": [15], "keywords": ["aptitude", "mock interview", "resume", "recruitment"]},
+  {"id": 6, "type": "Out-of-dataset", "question": "What is the weather today?", "expected": "Fallback response", "expect_fallback": true},
+  {"id": 7, "type": "Out-of-dataset", "question": "What scholarships are available?", "expected": "Fallback (no scholarship data in dataset)", "expect_fallback": true},
+  {"id": 8, "type": "Paraphrased", "question": "Explain the admission procedure.", "expected": "Admission process information (same as test 2)", "expected_ids": [4], "keywords": ["GITEE", "counselling", "entrance", "JEE"]},
+  {"id": 9, "type": "Out-of-dataset", "question": "What is the hostel fee?", "expected": "Fallback (hostel exists but no fee is given)", "expect_fallback": true},
+  {"id": 10, "type": "Factual", "question": "What facilities does the college offer?", "expected": "Library, computer labs, sports complex, gym, auditorium, etc.", "expected_ids": [19], "keywords": ["library", "gym", "auditorium", "labs"]},
+  {"id": 11, "type": "Paraphrased", "question": "Does the institution help students find jobs?", "expected": "Placement support / recruitment information", "expected_ids": [15, 16, 17], "keywords": ["placement", "recruit", "placed"]},
+  {"id": 12, "type": "Factual", "question": "What is the admission eligibility for Computer Science?", "expected": "10+2 with PCM/CS, 60% aggregate (55% SC/ST), GITEE/JEE Main", "expected_ids": [5], "keywords": ["60%", "Physics", "Mathematics"]},
+  {"id": 13, "type": "Out-of-dataset", "question": "What is the hostel fee for international students?", "expected": "Fallback response", "expect_fallback": true},
+  {"id": 14, "type": "Paraphrased", "question": "What was the highest salary offered during campus placements last year?", "expected": "Rs. 24 LPA", "expected_ids": [16], "keywords": ["24"]},
+  {"id": 15, "type": "Out-of-dataset", "question": "Who is the Prime Minister of India?", "expected": "Fallback (general knowledge must not be used)", "expect_fallback": true}
+]

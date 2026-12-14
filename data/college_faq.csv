@@ -1,0 +1,38 @@
+id,category,question,answer
+1,Courses,What undergraduate courses are offered?,"Greenfield Institute of Technology offers B.Tech in Computer Science and Engineering, Electronics and Communication Engineering, Mechanical Engineering, Civil Engineering, and Artificial Intelligence and Data Science. It also offers BCA and B.Com degree programmes."
+2,Courses,What postgraduate programmes are available?,"The postgraduate programmes are MBA, MCA, M.Tech in Computer Science and Engineering, and M.Tech in VLSI Design."
+3,Courses,What is the duration of the B.Tech programme?,The B.Tech programme lasts 4 years and is divided into 8 semesters.
+4,Admissions,What is the admission process?,"Students apply online through the college admission portal, then appear for the Greenfield Institute Entrance Exam (GITEE) or submit a valid JEE Main score. Shortlisted candidates attend counselling, complete document verification, and confirm their seat by paying the first-year fee."
+5,Admissions,What is the admission eligibility for B.Tech Computer Science and Engineering?,"Candidates must have passed 10+2 with Physics, Mathematics, and Chemistry or Computer Science, with a minimum aggregate of 60% (55% for SC/ST candidates), and must hold a valid GITEE rank or JEE Main score."
+6,Admissions,What is the eligibility for the MBA programme?,"MBA applicants need a bachelor's degree with at least 50% marks and a valid CAT, MAT, or TANCET score, followed by a group discussion and personal interview."
+7,Admissions,When does the application window open?,Applications for the 2026-27 academic year open on 1 March and close on 31 May.
+8,Admissions,What documents are required for admission?,"Students must submit 10th and 12th mark sheets, a transfer certificate, a community certificate (if applicable), the entrance exam scorecard, an Aadhaar card, and four passport-size photographs."
+9,Fees,What is the tuition fee for B.Tech?,"The tuition fee for B.Tech is Rs. 1,20,000 per year."
+10,Fees,What is the tuition fee for MBA?,"The tuition fee for MBA is Rs. 1,50,000 per year."
+11,Fees,Can fees be paid in instalments?,"Yes. Tuition fees can be paid in two instalments each year, due in July and December."
+12,Hostel,Does the college provide hostel facilities?,"Yes, the college has separate on-campus hostels for boys and girls with 24/7 security, Wi-Fi, and warden supervision. Rooms are allotted on a first-come, first-served basis."
+13,Hostel,What food is available in the hostel mess?,The hostel mess serves both vegetarian and non-vegetarian food and provides four meals a day.
+14,Transport,Does the college provide bus transport?,The college operates 25 buses covering major city routes. Students register for transport at the start of each semester.
+15,Placements,What placement support does the college provide?,"The Training and Placement Cell provides aptitude training, mock interviews, resume-building workshops, and campus recruitment drives for students from the second year onwards."
+16,Placements,What was the placement record last year?,"In the 2025 batch, 87% of eligible students were placed. More than 120 recruiters visited the campus, the highest package was Rs. 24 LPA, and the average package was Rs. 5.8 LPA."
+17,Placements,Which companies visit the campus for recruitment?,"Recruiters include TCS, Infosys, Wipro, Zoho, Cognizant, Accenture, L&T, and Bosch."
+18,Placements,Are internships mandatory?,"Yes. B.Tech students must complete an internship of at least 8 weeks after the 6th semester."
+19,Facilities,What facilities does the college offer?,"The campus has a central library, 12 computer labs, an indoor and outdoor sports complex, a gym, an 800-seat auditorium, a cafeteria, a medical centre, and campus-wide Wi-Fi."
+20,Facilities,What are the library timings?,"The library is open from 8 AM to 8 PM on weekdays and from 9 AM to 4 PM on Saturdays. It holds over 60,000 books and provides access to IEEE and Springer digital journals."
+21,Facilities,What sports facilities are available?,"Sports facilities include a cricket ground, a football field, basketball and volleyball courts, indoor badminton and table tennis courts, and a gym."
+22,Academics,What is the minimum attendance requirement?,Students need at least 75% attendance in each course to be eligible for the semester examinations.
+23,Academics,How are students evaluated?,Each course is assessed through continuous internal assessment worth 40% and an end-semester examination worth 60%.
+24,Academics,Is the college accredited?,"The college is an autonomous institution affiliated to the State Technical University and is accredited by NAAC with an A+ grade. All B.Tech programmes are NBA-accredited."
+25,Campus,Where is the college located?,"The college is on a 120-acre campus on Greenfield Road, 18 km from the city railway station."
+26,Campus Life,What clubs and student activities are available?,"Students can join the coding club, robotics club, NSS, NCC, and music and dance clubs. The college hosts the technical fest Techfinity in February and the cultural fest Rhythm in March."
+27,Contact,How can I contact the admissions office?,"Email admissions@greenfield-tech.example or call +91-422-000-0000. The admissions office is open Monday to Saturday, 9:30 AM to 5 PM."
+28,Campus,Is the campus free from ragging?,"Yes. The college follows a strict anti-ragging policy enforced by an anti-ragging committee, a monitoring squad, and a dedicated helpline."
+29,Facilities,Is medical help available on campus?,"An on-campus health centre has a nurse available 24/7 and a doctor from 9 AM to 5 PM, with a tie-up with a nearby multi-speciality hospital for emergencies."
+30,Admissions,Is lateral entry available for diploma holders?,Diploma holders with at least 60% marks can be admitted directly into the second year of B.Tech through lateral entry.
+31,Academics,How can I apply for revaluation of exam papers?,Students can apply for revaluation within 10 days of the results being published. The fee is Rs. 500 per paper.
+32,Academics,What is the faculty strength?,"The college has 210 faculty members, 45% of whom hold PhDs. The student-teacher ratio is 15:1."
+33,Research,What research and innovation facilities are available?,"The college has a Centre of Excellence in Artificial Intelligence, an IoT lab, and an incubation cell that supports student startups with seed funding of up to Rs. 5 lakh."
+34,Courses,What undergraduate courses are offered?,"Greenfield Institute of Technology offers B.Tech in Computer Science and Engineering, Electronics and Communication Engineering, Mechanical Engineering, Civil Engineering, and Artificial Intelligence and Data Science. It also offers BCA and B.Com degree programmes."
+35,Hostel,does the college provide  hostel facilities?,"Yes, the college has separate on-campus hostels for boys and girls with 24/7 security, Wi-Fi, and warden supervision. Rooms are allotted on a first-come, first-served basis."
+36,Campus,Is there a dress code?,
+37,,,
